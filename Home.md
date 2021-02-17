@@ -1,0 +1,7 @@
+# Welcome to the oss-repo wiki!
+
+## Area of interest
+I am not sure what type of project I would like to do, but an idea I am currently considering is a website or app that helps inform people about political legislation and politicians in their area. I know of at least two similar open-source projects already in development: [Truth Loop](https://developer.ibm.com/languages/node-js/tutorials/truth-loop/) and [Legit-Info](https://developer.ibm.com/tutorials/legit-info/). The first is a mobile app, and the second is a web application. Both seem to focus on providing a single place for easily digestible information on legislation, with the former also including a community/discussion aspect.
+
+If I were to work on a project in this area I would have a focus on easily digestible information, similar to the projects mentioned above, though I think I would want the focus to be more of a news outlet of sorts rather than just a place to search for information on legislation. I think it could be impactful to have an app that reminds users of upcoming elections and also informs them of legislation that is going to be voted on in their city/state/country along with how it affects them. I do not have any experience with building a project of this sort so I am not sure what type of technologies I should use. I will look more into the feasibility of a project like this, but I think python or JavaScript are both potentially appropriate languages to use that I have varying degrees of familiarity with.
+
